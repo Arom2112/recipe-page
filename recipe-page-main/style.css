@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: hsl(30, 54%, 90%);
+}
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(30, 54%, 90%);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(14, 45%, 36%);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(14, 45%, 26%);
+}
+
+:root {
+  --bg: hsl(30, 54%, 90%);
+  --card-bg: white;
+  --title: hsl(24, 5%, 18%);
+  --subtitle: hsl(14, 45%, 36%);
+  --text: hsl(30, 10%, 34%);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(4px);
+  transition: all 0.6s ease-out;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+
+.card {
+  background-color: white;
+  max-width: 600px; 
+  margin: 50px auto; 
+  padding: 30px; 
+  border-radius: 20px; 
+  text-align: left; /* debe ser left, no center */
+}
+section {
+  margin-bottom: 24px;
+}
+
+.omelette {
+  width: 100%;             /* ocupa el ancho total de la card */
+  display: block;          /* elimina espacios invisibles del inline-block */
+  border-radius: 20px 20px 0 0; /* redondea solo arriba */
+}
+h1{
+  font-family: 'Young Serif', serif;
+  color: var(--title);
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+h3{
+  font-family: 'Young Serif';
+  color: var(--subtitle);
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+p, li {
+  color: var(--text);
+  line-height: 1.5;
+}
+h4{
+  color: hsl(332, 51%, 32%) ;
+  font-size: 1.2rem;
+}
+header{
+  margin-bottom: 20px;
+}
+.preparation{
+  padding: 30px;
+  border-radius: 10px;
+  margin: 20px 0;
+  background-color: hsla(332, 47%, 52%, 0.11);
+}
+.preparation li::marker {
+  color: hsl(332, 51%, 32%);
+}
+section{
+  margin:20px 0;
+}
+.ingredients,
+.instructions,
+.nutrition {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+  padding-bottom: 20px;
+}
+.instructions li {
+  margin-bottom: 15px;
+  font-weight: 400; /* deja el bold solo para títulos */
+}
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.nutrition-table tr {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-table tr:last-child {
+  border-bottom: none;
+}
+
+.nutrition-table td {
+  padding: 10px 0;
+}
+
+.nutrition-table td:first-child {
+  width: 50%; /* mantiene alineado todo */
+  color: var(--text);
+}
+
+.nutrition-table .value {
+  color: var(--subtitle);
+  font-weight: 700;
+  text-align: left; 
+}
+/* ===== RESPONSIVE (MÓVIL) ===== */
+@media (max-width: 600px) {
+  body {
+    background-color: #ffffff;          /* en móvil el fondo es todo blanco */
+  }
+
+  .recipe {
+    padding: 0;                         /* que el main no meta margen extra */
+  }
+
+  .card {
+    margin: 0;                          /* que ocupe todo el ancho */
+    border-radius: 0;                   /* sin bordes redondeados en los lados */
+    padding: 24px 24px 32px;            /* un poco menos de padding */
+  }
+
+  .omelette {
+    border-radius: 0;                   /* la imagen al ras en móvil */
+  }
+
+  h1 {
+    font-size: 2rem;                    /* un poco más pequeño para pantallas chicas */
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;                 /* texto un pelín más compacto */
+  }
+}
+
+
+
+
+
